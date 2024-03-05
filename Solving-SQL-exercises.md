@@ -1,2 +1,2 @@
-# Project goal (https://github.com/pvslav/portfolio/wiki/Solving-SQL-exercises#project-goal)
+# [Project goal] (https://github.com/pvslav/portfolio/wiki/Solving-SQL-exercises#project-goal)
 Solve SQL exercises from popular online sources, such as DataLemur and Leetcode, to hone my SQL skills and make them even stronger. I chose these platforms since they provide real-life questions and challenges from existing worldwide companies.
